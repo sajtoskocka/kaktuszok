@@ -1,0 +1,95 @@
+*{
+    max-width: 900px;
+    margin: auto;
+}
+h1{
+    padding-top: 100px;
+}
+
+body{
+    margin: auto;
+     max-width: 900px;
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr;
+     grid-template-areas: 
+     "h  h  h"
+     "n  n  n"
+     "a ar ar"
+     "f  f  f"
+     
+     ;
+     
+
+}
+
+header{
+    color: white;
+    background-color: cornflowerblue;
+    font-size: 20px;
+    border: 2px solid blue;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    grid-area: h;
+}
+
+nav{
+    background-color: blue;
+    border-radius: 5px;
+    grid-area: n;
+    padding: 10px;
+    margin: 10px;
+    height: 40px;
+    border-radius: 5px;
+    gap: 10px;
+}
+
+nav a{
+    text-decoration: none;
+    padding: 10px;
+    text-align: center;
+    margin: 10px;
+
+}
+
+a{
+    color: yellow;
+    
+}
+
+a:hover{
+    background-color: cornflowerblue;
+    border-radius: 5px;
+}
+
+aside{
+    background-color: cornflowerblue;
+    border: 2px solid blue;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 5px;
+    grid-area: a;
+}
+
+article{
+    background-color: cornflowerblue;
+    border: 2px solid blue;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 5px;
+    grid-area: ar;
+}
+
+
+footer{
+    background-color: cornflowerblue;
+    border: 2px solid blue;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+    grid-area: f;
+    text-align: center;
+    color: white;
+}
+
